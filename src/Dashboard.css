@@ -1,0 +1,275 @@
+/* 🌟 Base Styles */
+.dashboard {
+  display: flex;
+  height: 100vh;
+  background: #f4f7fc;
+  font-family: "Segoe UI", sans-serif;
+  transition: background 0.3s, color 0.3s;
+  color: #333;
+}
+
+/* 🌙 Dark Mode */
+.dashboard.dark {
+  background: #1e1e2e;
+  color: #f4f7fc;
+}
+
+.dashboard.dark h1,
+.dashboard.dark h2,
+.dashboard.dark .task-info span {
+  color: #f4f7fc;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #fff;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s;
+}
+
+.dashboard.dark .sidebar {
+  background: #2a2a3c;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.6);
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #6a4cf5;
+}
+
+.dashboard.dark .sidebar h2 {
+  color: #a78bfa;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 12px 0;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.sidebar li.active {
+  font-weight: bold;
+  background: #eee6ff;
+  color: #6a4cf5;
+}
+
+.dashboard.dark .sidebar li.active {
+  background: #3a3a4f;
+  color: #a78bfa;
+}
+
+.logout,
+.mode-toggle {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #6a4cf5;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.logout:hover,
+.mode-toggle:hover {
+  background: #5b39e0;
+}
+
+.dashboard.dark .logout,
+.dashboard.dark .mode-toggle {
+  background: #3a3a4f;
+  color: #fff;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 30px;
+  transition: background 0.3s, color 0.3s;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: #333;
+}
+
+.dashboard.dark h1 {
+  color: #f4f7fc;
+}
+
+/* Task List */
+.task-list {
+  margin-top: 20px;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 14px 20px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, background 0.3s, color 0.3s;
+}
+
+.task-card:hover {
+  transform: translateY(-2px);
+}
+
+.dashboard.dark .task-card {
+  background: #2a2a3c;
+  color: #f4f7fc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.task-card.done-card {
+  background: #e7f9ed;
+}
+
+.dashboard.dark .task-card.done-card {
+  background: #264d36;
+}
+
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.task-info span {
+  font-size: 16px;
+}
+
+.task-info span.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.dashboard.dark .task-info span.done {
+  color: #bbb;
+}
+
+/* Categories */
+.category {
+  font-size: 12px;
+  margin-left: 10px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.category.work {
+  background: #fde047;
+  color: #78350f;
+}
+
+.category.home {
+  background: #bbf7d0;
+  color: #065f46;
+}
+
+.category.study {
+  background: #bfdbfe;
+  color: #1e3a8a;
+}
+
+.category.general {
+  background: #ddd6fe;
+  color: #4c1d95;
+}
+
+/* Task Actions */
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s;
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+}
+
+.icon-btn.delete {
+  color: #f55;
+}
+
+.completed-icon {
+  font-size: 20px;
+  color: green;
+}
+
+.timer {
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dashboard.dark .timer {
+  color: #ddd;
+}
+
+/* Add Task Section */
+.add-task {
+  display: flex;
+  margin-top: 20px;
+}
+
+.add-task input,
+.add-task select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dashboard.dark .add-task input,
+.dashboard.dark .add-task select {
+  background: #2a2a3c;
+  color: #f4f7fc;
+  border: 1px solid #444;
+}
+
+.add-btn {
+  margin-left: 10px;
+  padding: 12px 16px;
+  border: none;
+  background: #6a4cf5;
+  color: white;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-btn:hover {
+  background: #5b39e0;
+}
